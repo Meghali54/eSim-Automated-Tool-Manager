@@ -1,0 +1,19 @@
+[project]
+name = "esim-tool-manager"
+version = "0.1.0"
+description = "Automated Tool Manager for eSim"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+esim-tm = "esim_tool_manager.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["esim_tool_manager*"]
+
+[tool.setuptools.package-data]
+esim_tool_manager = ["registry.json"]

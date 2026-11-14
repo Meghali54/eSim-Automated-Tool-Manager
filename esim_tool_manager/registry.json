@@ -1,0 +1,130 @@
+{
+  "tools": {
+    "ngspice": {
+      "description": "Open-source mixed-level circuit simulator used by eSim",
+      "binaries": [
+        "ngspice",
+        "ngspice_con"
+      ],
+      "version_cmd": [
+        "--version"
+      ],
+      "version_regex": "ngspice-(\\d+(?:\\.\\d+)*)",
+      "min_version": "36",
+      "requires": [],
+      "packages": {
+        "apt": "ngspice",
+        "dnf": "ngspice",
+        "pacman": "ngspice",
+        "brew": "ngspice"
+      },
+      "manual_url": "https://ngspice.sourceforge.io/download.html",
+      "search_paths": [
+        "%ProgramFiles%/Spice64/bin",
+        "%ProgramFiles%/Spice64/bin_dll"
+      ]
+    },
+    "kicad": {
+      "description": "Schematic capture and PCB layout (eSim uses KiCad)",
+      "binaries": [
+        "kicad-cli",
+        "kicad"
+      ],
+      "version_cmd": [
+        "--version"
+      ],
+      "version_regex": "(\\d+\\.\\d+(?:\\.\\d+)?)",
+      "min_version": "7.0",
+      "requires": [],
+      "packages": {
+        "apt": "kicad",
+        "dnf": "kicad",
+        "pacman": "kicad",
+        "brew": "kicad",
+        "choco": "kicad",
+        "winget": "KiCad.KiCad"
+      },
+      "manual_url": "https://www.kicad.org/download/",
+      "search_paths": ["%ProgramFiles%/KiCad/*/bin", "%LOCALAPPDATA%/Programs/KiCad/*/bin", "%LOCALAPPDATA%/Programs/KiCad/bin"]
+    },
+    "ghdl": {
+      "description": "VHDL simulator (NGHDL mixed-signal flow)",
+      "binaries": [
+        "ghdl"
+      ],
+      "version_cmd": [
+        "--version"
+      ],
+      "version_regex": "GHDL (\\d+\\.\\d+(?:\\.\\d+)?)",
+      "min_version": "2.0",
+      "requires": [],
+      "packages": {
+        "apt": "ghdl",
+        "dnf": "ghdl",
+        "pacman": "ghdl",
+        "brew": "ghdl"
+      },
+      "manual_url": "https://github.com/ghdl/ghdl/releases"
+    },
+    "verilator": {
+      "description": "Verilog simulator (Makerchip / digital flow)",
+      "binaries": [
+        "verilator"
+      ],
+      "version_cmd": [
+        "--version"
+      ],
+      "version_regex": "Verilator (\\d+\\.\\d+)",
+      "min_version": "4.0",
+      "requires": [],
+      "packages": {
+        "apt": "verilator",
+        "dnf": "verilator",
+        "pacman": "verilator",
+        "brew": "verilator"
+      },
+      "manual_url": "https://verilator.org/guide/latest/install.html"
+    },
+    "iverilog": {
+      "description": "Icarus Verilog simulator",
+      "binaries": [
+        "iverilog"
+      ],
+      "version_cmd": [
+        "-V"
+      ],
+      "version_regex": "version (\\d+\\.\\d+)",
+      "min_version": "10.0",
+      "requires": [],
+      "packages": {
+        "apt": "iverilog",
+        "dnf": "iverilog",
+        "pacman": "iverilog",
+        "brew": "icarus-verilog"
+      },
+      "manual_url": "https://bleyer.org/icarus/"
+    },
+    "python3": {
+      "description": "Python interpreter (eSim GUI and plugins)",
+      "binaries": [
+        "python3",
+        "python"
+      ],
+      "version_cmd": [
+        "--version"
+      ],
+      "version_regex": "Python (\\d+\\.\\d+(?:\\.\\d+)?)",
+      "min_version": "3.8",
+      "requires": [],
+      "packages": {
+        "apt": "python3",
+        "dnf": "python3",
+        "pacman": "python",
+        "brew": "python",
+        "choco": "python",
+        "winget": "Python.Python.3.12"
+      },
+      "manual_url": "https://www.python.org/downloads/"
+    }
+  }
+}
